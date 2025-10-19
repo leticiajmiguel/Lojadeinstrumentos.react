@@ -1,0 +1,30 @@
+.header{
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+
+.primeira_imagem{
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+
+.nav{
+    position:absolute;
+    top: 60%;
+    left: 60%;
+    width: 35%;
+    height: 30px;
+    background-color: rgb(247, 247, 250);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 8px;
+}
+
+.nav a{
+    color: #791717;
+    text-decoration: none;
+}

@@ -1,0 +1,21 @@
+body {
+    position: absolute;
+    width: 100%;
+    height: 200px ;
+    background-image: url('./assets/imagens/guitarra_fundo_body.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    float: left;
+    z-index: 0;
+ 
+}
+
+main{
+    position: relative;
+    width:80%;
+    height:auto;
+    background-color: #791717bb;
+    font-family: verdana;
+    margin:auto;
+    font-size: 12px;
+}
